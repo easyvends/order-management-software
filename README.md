@@ -1,27 +1,18 @@
 # Order Management Software Guide — Streamlit App
 
-This is a Streamlit Community Cloud app containing an informational article targeting **order management software**.
+A clean, neutral article experience about **order management software**, with simple original order-fulfilment artwork and a restrained editorial layout. The page has no branded hero image and the Streamlit footer is hidden.
 
-## App details
-- Suggested repository: `order-management-software-guide`
-- Streamlit entrypoint: `app.py`
-- Article source: `article.md`
-- Target resource: https://www.easyvend.com.au/online-order-management-system/
+## Files
+- `app.py` — Streamlit app entrypoint.
+- `article.md` — full article content.
+- `order-management-illustration.png` — simple generic order-to-fulfilment illustration.
+- `index.html` — standalone HTML file containing the requested Google site-verification meta tag.
+- `requirements.txt` — Streamlit dependency.
 
-## Deploy on Streamlit Community Cloud
-1. Create a GitHub repository and upload the contents of this folder to its root.
-2. Open https://share.streamlit.io/ and sign in using GitHub.
-3. Select **Create app**.
-4. Choose your repository and branch (usually `main`).
-5. Set the app file path to `app.py`.
-6. Deploy. Community Cloud installs packages listed in `requirements.txt`.
-7. Choose an available Streamlit app subdomain if prompted.
+## Deploy
+1. Upload the contents of this folder to a GitHub repository.
+2. Open https://share.streamlit.io/ and sign in.
+3. Create an app, select the repository and branch, and set the entrypoint to `app.py`.
+4. Deploy.
 
-Streamlit Community Cloud deploys from a GitHub repository; this is not GitHub Pages hosting. See the official instructions:
-https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy
-
-## Important notes
-- `robots.txt` and `sitemap.xml` are included as reference files only. Streamlit apps do not automatically publish these as website-root crawler endpoints.
-- Streamlit is an interactive app framework, not a conventional static SEO website. Search engines may not index app content the same way they index a static HTML page. Do not assume this app will create a conventional crawlable backlink or improve rankings.
-- The EasyVend dashboard image is remotely embedded from the URL listed in `app.py`. Confirm permission to reuse it before publishing. If permission is unavailable, replace it with an image you own or are licensed to use.
-- The article includes a contextual link to the target page. Keep it relevant and useful; avoid keyword stuffing or artificial link schemes.
+**Google verification note:** Streamlit Community Cloud does not automatically use this standalone `index.html` as the app's page head. The meta tag must be present in the actual HTML of the property being verified; this file alone will not verify a `*.streamlit.app` URL.
