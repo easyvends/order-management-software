@@ -1,0 +1,3 @@
+# Reference only: Streamlit Community Cloud does not automatically serve this file at the app domain root.
+User-agent: *
+Allow: /
